@@ -1,1 +1,3 @@
-User-agent: *\nAllow: /\nSitemap: https://www.eletrotecnicacintra.com.br/sitemap.xml
+User-agent: *
+Allow: /
+# Add the absolute Sitemap URL after the official domain is configured.
