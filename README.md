@@ -40,3 +40,7 @@ npm run preview
 - FAQ, horário, endereço, rota via Google Maps e dados estruturados LocalBusiness.
 
 O modelo 3D é uma representação visual estilizada, não um modelo técnico de um equipamento específico. A galeria permanece sem imagens de trabalhos até a oficina fornecer fotografias reais.
+
+## Status de publicação
+
+O workflow de GitHub Pages está configurado no repositório. Para publicar, habilite **Settings → Pages → Build and deployment → GitHub Actions**. O domínio oficial ainda não foi informado; por isso, o sitemap permanece sem URLs absolutas e deve ser preenchido após a definição do domínio.
