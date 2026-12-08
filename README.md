@@ -16,17 +16,25 @@ npm run build
 npm run preview
 ```
 
-## Publicação na Cloudflare Pages
+## Publicação na Cloudflare Workers
 
-Conecte este repositório GitHub a um projeto **Cloudflare Pages** e configure:
+Este projeto publica o site como um **Worker com assets estáticos**, mantendo o padrão de endereço `.workers.dev`.
 
-- Framework preset: **Vite**
-- Production branch: `main`
+No painel Cloudflare, conecte o repositório GitHub ao Worker e configure o build:
+
+- Root directory: `/`
 - Build command: `npm run build`
-- Build output directory: `dist`
-- Root directory: `/` (padrão)
+- Deploy command: `npx wrangler deploy`
+- Production branch: `main`
 
-Não é necessário configurar variáveis de ambiente para o build atual. O arquivo `public/_redirects` mantém as rotas do React Router funcionando quando uma página interna é acessada diretamente ou atualizada.
+O arquivo `wrangler.jsonc` aponta os arquivos gerados em `dist` e configura o fallback de Single Page Application para as rotas do React Router. Não configure um arquivo `index.js` de Worker manual nem substitua o projeto por um template Hello World.
+
+Para implantação manual, após autenticar o Wrangler com a conta Cloudflare:
+
+```bash
+npm install
+npm run deploy
+```
 
 ## Estrutura
 
