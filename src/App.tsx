@@ -5,7 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { ContactShadows, Environment, OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
-import { ArrowDown, ArrowRight, ArrowUpRight, Atom, Award, Check, ChevronDown, ChevronLeft, ChevronRight, Clock3, Cog, Cpu, Gauge, MapPin, Menu, MessageCircle, Phone, ShieldCheck, Sparkles, Wrench, X, Zap } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUpRight, Atom, Award, Check, ChevronDown, ChevronLeft, ChevronRight, Clock3, Cog, Cpu, Gauge, MapPin, MessageCircle, Phone, ShieldCheck, Sparkles, Wrench, Zap } from 'lucide-react';
 
 const PHONE='5511971298252';
 const ADDRESS='Rua Benedito José da Silva, 85 - Lavapés, Mairiporã - SP, 07600-553, Brasil';
