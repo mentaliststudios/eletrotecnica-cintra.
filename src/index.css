@@ -762,3 +762,77 @@ h1,h2,h3,h4,.brand b,.button,.nav nav>a{
  .feature-service{grid-template-columns:1fr}
  .feature-service .feature-index{grid-column:1}
 }
+
+
+/* CINTRA — acabamento orgânico: curvas, profundidade e superfícies suaves */
+:root{--radius-card:22px;--radius-panel:28px;--radius-pill:999px}
+.button,.nav-cta,.nav-mobile-cta{border-radius:var(--radius-pill);box-shadow:0 8px 22px #0002}
+.button-yellow{box-shadow:0 10px 28px #ffc40026}
+.button-outline{border-radius:var(--radius-pill);background:#ffffff06}
+.menu-toggle{border-radius:14px}
+.service-card,.feature-service,.form-panel,.visit-hours,.hours-card,.preview-empty,
+.gallery-notice,.gallery-empty,.faq-preview-list>div,.map-placeholder,
+.map-overlay,.photo-note,.proof-icon,.feature-icon,.service-symbol{
+ border-radius:var(--radius-card)
+}
+.services-grid{background:transparent;border:0;gap:18px}
+.service-card{border:1px solid #ffffff12;box-shadow:0 12px 34px #00000016}
+.service-card:hover{transform:translateY(-7px);border-color:#ffc40055;box-shadow:0 24px 55px #0005}
+.service-symbol{border-radius:15px}
+.service-card-bottom a{border-radius:50%;transition:transform .3s,background .3s}
+.service-card:hover .service-card-bottom a{transform:rotate(-35deg)}
+.feature-service{border-radius:26px;margin-bottom:18px;box-shadow:0 18px 50px #0003}
+.feature-icon{border-radius:18px}
+.form-panel{border-radius:30px;box-shadow:0 25px 75px #0005}
+.form-panel input,.form-panel textarea,.form-panel select{border-radius:13px}
+.form-submit{border-radius:var(--radius-pill)}
+.photo-note{border-radius:16px}
+.hours-card,.visit-hours{border-radius:22px}
+.map-placeholder{border-radius:24px}
+.map-overlay{border-radius:16px}
+.gallery-notice{border:1px solid #ffc40035;border-left:4px solid var(--yellow)}
+.gallery-empty{border-style:dashed;border-radius:28px;background:radial-gradient(ellipse at 50% 0%,#ffc4000d,transparent 60%)}
+.preview-empty{border-radius:26px}
+.faq-preview-list>div{border:1px solid #ffffff12;border-left:3px solid var(--yellow);border-radius:0 18px 18px 0}
+.faq-item{border-bottom:0;margin:10px 0;padding:0 18px;border-radius:16px;background:#ffffff07;transition:background .25s}
+.faq-list{border-top:0}
+.faq-item>button{padding:22px 0}
+.faq-item.expanded{background:#ffffff0c}
+.contact-method{padding-inline:14px;border-radius:14px;transition:background .25s,transform .25s}
+.contact-method:hover{background:#ffffff08;transform:translateX(5px)}
+.proof-icon{border-radius:15px;background:#ffc4000b}
+.hero-proof{gap:16px}
+.hero:after{right:-120px;top:70px}
+.hero-visual:before{content:'';position:absolute;inset:9% 4%;border:1px solid #ffc40016;border-radius:48% 52% 55% 45%;transform:rotate(-12deg);pointer-events:none}
+.visual-glow{border-radius:48% 52% 60% 40%}
+.intro-grid>div:first-child:before{border-radius:var(--radius-pill)}
+.intro-grid>div:first-child{padding-top:8px;padding-bottom:8px}
+.standards-list>div{border-radius:14px;padding-inline:16px;transition:background .25s,transform .25s}
+.standards-list>div:hover{transform:translateX(5px);padding-left:16px;background:#ffffff0a}
+.history-band{border-radius:0 0 64px 64px}
+.contact-strip{border-radius:56px 56px 0 0}
+.contact-strip .button-yellow{border-radius:var(--radius-pill);box-shadow:0 12px 30px #17191b25}
+.page-hero{border-radius:0 0 56px 56px}
+.page-hero:before{border-radius:50%}
+.gallery-filters button{border-radius:var(--radius-pill);padding:11px 18px}
+.gallery-empty-icon{border-radius:24px}
+.whatsapp-float{border-radius:var(--radius-pill);box-shadow:0 14px 38px #0007,0 0 0 7px #ffc40012}
+.footer{border-radius:54px 54px 0 0}
+@media(max-width:760px){
+ .services-grid{grid-template-columns:1fr;gap:13px}
+ .service-card{min-height:0;padding:25px 23px;border-radius:20px}
+ .feature-service{border-radius:22px}
+ .page-hero{border-radius:0 0 34px 34px}
+ .history-band{border-radius:0 0 34px 34px}
+ .contact-strip{border-radius:34px 34px 0 0}
+ .footer{border-radius:34px 34px 0 0}
+ .form-panel{border-radius:24px}
+ .faq-item{padding-inline:14px}
+ .hero-visual:before{inset:12% 0}
+ .contact-method:hover{transform:none}
+}
+@media(prefers-reduced-motion:no-preference){
+ .service-card,.feature-service,.preview-empty,.gallery-empty,.visit-hours,.form-panel{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+ .feature-service:hover{transform:translateY(-4px);border-color:#ffc40045}
+ .preview-empty:hover,.gallery-empty:hover{transform:translateY(-4px)}
+}
