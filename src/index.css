@@ -988,3 +988,36 @@ a:active,button:active,[role="button"]:active{transform:scale(.975)}
 .section-title:after{content:'';display:block;width:54px;height:2px;margin-top:25px;background:linear-gradient(90deg,var(--yellow),transparent);transform-origin:left;opacity:.8}
 .hero-map-card:after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff08}
 @media(prefers-reduced-motion:reduce){.menu-toggle,.menu-lines i,.service-card:before,.service-symbol{transition:none!important}}
+
+
+/* CINTRA — teste de glow amarelo premium (reversível) */
+:root{
+ --yellow-glow:rgba(255,196,0,.22);
+ --yellow-glow-strong:rgba(255,196,0,.34);
+}
+/* Reflexo controlado nos destaques tipográficos */
+.hero h1 span,.page-hero h1 span,.intro-grid h2 span,.section-title h2 span,
+.standards-layout h2 span,.history-band h2 span,.contact-strip h2 span,
+.feature-service h2 span,.about-grid h2 span,.timeline h3 span,.faq-layout h2 span,
+.form-panel h2 span,.gallery-empty h2 span{
+ text-shadow:0 0 18px rgba(255,196,0,.16),0 0 34px rgba(255,196,0,.08);
+}
+/* Botões amarelos com halo macio, sem aparência fluorescente */
+.button-yellow,.nav-cta,.nav-mobile-cta{
+ box-shadow:0 5px 18px rgba(255,196,0,.12),0 0 24px rgba(255,196,0,.07);
+ transition:transform .28s var(--motion-ease),background .28s ease,box-shadow .32s ease;
+}
+.button-yellow:hover,.nav-cta:hover,.nav-mobile-cta:hover{
+ box-shadow:0 8px 24px rgba(255,196,0,.2),0 0 34px rgba(255,196,0,.16);
+}
+/* Pequenos pontos de luz nos detalhes técnicos */
+.eyebrow>span,.live-dot,.proof-icon,.feature-icon,.service-symbol{
+ filter:drop-shadow(0 0 5px rgba(255,196,0,.18));
+}
+.live-dot{box-shadow:0 0 8px rgba(255,196,0,.65),0 0 18px rgba(255,196,0,.24)}
+.proof-icon,.feature-icon{box-shadow:inset 0 0 18px rgba(255,196,0,.035),0 0 16px rgba(255,196,0,.07)}
+.service-card:hover .service-symbol{box-shadow:0 0 18px rgba(255,196,0,.12)}
+.hero-map-card:hover,.map-placeholder:hover{box-shadow:0 12px 38px rgba(0,0,0,.18),0 0 22px rgba(255,196,0,.06)}
+@media(prefers-reduced-motion:reduce){
+ .button-yellow,.nav-cta,.nav-mobile-cta{transition:none!important}
+}
