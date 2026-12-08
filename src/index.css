@@ -889,3 +889,70 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible,input:focus-v
  .route-transition{will-change:auto}
  a:active,button:active,[role="button"]:active,.service-card:active,.faq-item>button:active,.contact-method:active{transform:none}
 }
+
+
+/* CINTRA — sistema de movimento global, preciso e consistente */
+:root{--motion-ease:cubic-bezier(.22,.61,.36,1);--motion-fast:180ms;--motion-base:320ms;--motion-slow:520ms}
+.route-transition{min-height:55vh;transform-origin:50% 0;will-change:opacity,transform;overflow:clip}
+.route-transition>section,.route-transition>main>section{animation:cintra-section-enter .58s var(--motion-ease) both}
+.route-transition>section:nth-of-type(2),.route-transition>main>section:nth-of-type(2){animation-delay:70ms}
+.route-transition>section:nth-of-type(3),.route-transition>main>section:nth-of-type(3){animation-delay:130ms}
+.route-transition>section:nth-of-type(4),.route-transition>main>section:nth-of-type(4){animation-delay:190ms}
+.route-transition>section:nth-of-type(5),.route-transition>main>section:nth-of-type(5){animation-delay:250ms}
+@keyframes cintra-section-enter{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.route-transition .page-hero .container>*{animation:cintra-item-enter .52s var(--motion-ease) both}
+.route-transition .page-hero .container>*:nth-child(1){animation-delay:70ms}
+.route-transition .page-hero .container>*:nth-child(2){animation-delay:130ms}
+.route-transition .page-hero .container>*:nth-child(3){animation-delay:190ms}
+@keyframes cintra-item-enter{from{opacity:0;transform:translate3d(0,16px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.route-transition .standards-list>div,.route-transition .timeline>div,.route-transition .faq-item,.route-transition .contact-method,.route-transition .hours-card,.route-transition .form-panel,.route-transition .gallery-notice,.route-transition .gallery-empty,.route-transition .feature-service,.route-transition .visit-hours{
+ animation:cintra-item-enter .48s var(--motion-ease) both
+}
+.route-transition .standards-list>div:nth-child(2),.route-transition .timeline>div:nth-child(2),.route-transition .faq-item:nth-child(2){animation-delay:55ms}
+.route-transition .standards-list>div:nth-child(3),.route-transition .timeline>div:nth-child(3),.route-transition .faq-item:nth-child(3){animation-delay:100ms}
+.route-transition .standards-list>div:nth-child(4),.route-transition .timeline>div:nth-child(4),.route-transition .faq-item:nth-child(4){animation-delay:145ms}
+.route-transition .standards-list>div:nth-child(5),.route-transition .timeline>div:nth-child(5),.route-transition .faq-item:nth-child(5){animation-delay:190ms}
+.route-transition .service-card{will-change:transform,opacity}
+.route-transition .hero-copy>*{animation:cintra-item-enter .55s var(--motion-ease) both}
+.route-transition .hero-copy>*:nth-child(1){animation-delay:60ms}
+.route-transition .hero-copy>*:nth-child(2){animation-delay:120ms}
+.route-transition .hero-copy>*:nth-child(3){animation-delay:180ms}
+.route-transition .hero-copy>*:nth-child(4){animation-delay:240ms}
+.route-transition .hero-copy>*:nth-child(5){animation-delay:300ms}
+.route-transition .hero-visual>*{animation:cintra-item-enter .62s var(--motion-ease) both}
+.route-transition .hero-visual>*:nth-child(2){animation-delay:90ms}
+.route-transition .hero-visual>*:nth-child(3){animation-delay:150ms}
+.route-transition .hero-visual>*:nth-child(4){animation-delay:210ms}
+.route-transition .hero-visual>*:nth-child(5){animation-delay:270ms}
+.faq-item>p{overflow:hidden}
+.faq-chevron{display:grid;place-items:center;transform-origin:center}
+.faq-item>button{transition:color var(--motion-fast) ease,background var(--motion-base) ease,padding var(--motion-base) ease}
+.faq-item.expanded{transition:background var(--motion-base) ease,box-shadow var(--motion-base) ease}
+.gallery-filters button{transition:color var(--motion-fast) ease,background var(--motion-base) ease,border-color var(--motion-base) ease,transform var(--motion-fast) ease,box-shadow var(--motion-base) ease}
+.gallery-filters button.active{box-shadow:0 7px 18px #19232b18}
+.nav nav{transition:opacity .28s var(--motion-ease),transform .28s var(--motion-ease),visibility .28s}
+.nav nav>a{transition:color var(--motion-fast) ease,transform var(--motion-fast) ease,background var(--motion-fast) ease}
+.menu-toggle svg{transition:transform .25s var(--motion-ease),opacity .2s ease}
+a,button,[role="button"]{transition-property:color,background-color,border-color,box-shadow,transform,opacity,filter;transition-duration:var(--motion-base);transition-timing-function:var(--motion-ease)}
+input,select,textarea{transition:border-color var(--motion-base) ease,background-color var(--motion-base) ease,box-shadow var(--motion-base) ease,color var(--motion-base) ease}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px #d5ad6826}
+input::placeholder,textarea::placeholder{transition:color var(--motion-base) ease,opacity var(--motion-base) ease}
+a:active,button:active,[role="button"]:active{transform:scale(.975)}
+.button:active,.nav-cta:active,.nav-mobile-cta:active,.whatsapp-float:active{transform:scale(.955)}
+.button-yellow,.button-outline,.button-dark,.nav-cta,.nav-mobile-cta,.whatsapp-float{transition:transform var(--motion-fast) var(--motion-ease),background var(--motion-base) ease,box-shadow var(--motion-base) ease,color var(--motion-base) ease}
+.hero-map-card,.map-placeholder,.map-overlay,.proof-icon,.service-symbol,.feature-icon{transition:transform var(--motion-base) var(--motion-ease),border-color var(--motion-base) ease,box-shadow var(--motion-base) ease,background-color var(--motion-base) ease}
+.contact-method,.standards-list>div,.service-card,.feature-service,.preview-empty,.gallery-empty,.hours-card,.visit-hours,.form-panel{transition:transform var(--motion-base) var(--motion-ease),box-shadow var(--motion-base) ease,border-color var(--motion-base) ease,background-color var(--motion-base) ease}
+.form-panel input:focus,.form-panel textarea:focus,.form-panel select:focus{border-color:var(--gold-dark)}
+@media(max-width:760px){
+ .nav nav{display:flex;opacity:0;visibility:hidden;pointer-events:none;transform:translate3d(0,-12px,0);transition:opacity .26s var(--motion-ease),transform .26s var(--motion-ease),visibility .26s}
+ .nav nav.nav-open{opacity:1;visibility:visible;pointer-events:auto;transform:translate3d(0,0,0)}
+}
+@media(prefers-reduced-motion:reduce){
+ .route-transition>section,.route-transition>main>section,.route-transition .page-hero .container>*,
+ .route-transition .standards-list>div,.route-transition .timeline>div,.route-transition .faq-item,
+ .route-transition .contact-method,.route-transition .hours-card,.route-transition .form-panel,
+ .route-transition .gallery-notice,.route-transition .gallery-empty,.route-transition .feature-service,
+ .route-transition .visit-hours,.route-transition .hero-copy>*,.route-transition .hero-visual>*{animation:none!important}
+ .route-transition{will-change:auto}
+ *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
