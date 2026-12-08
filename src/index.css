@@ -509,3 +509,78 @@ body{background:#111315;color:#f4f4f1}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+
+/* CINTRA — ajuste fino de tipografia e escala de leitura */
+:root{
+  font-family:'Manrope',sans-serif;
+  font-size:16px;
+  font-optical-sizing:auto;
+  text-size-adjust:100%;
+}
+body{font-size:16px;line-height:1.7;letter-spacing:-.012em}
+h1,h2,h3,h4,.brand b{
+  font-family:'Space Grotesk','Manrope',sans-serif;
+  font-weight:700;
+  text-wrap:balance;
+}
+.hero h1,.page-hero h1{
+  font-size:clamp(3rem,5.7vw,5rem);
+  line-height:1.02;
+  letter-spacing:-.065em;
+  max-width:760px;
+}
+.hero-lead{font-size:clamp(1.05rem,1.35vw,1.18rem);line-height:1.8;max-width:540px}
+.intro-grid h2,.section-title h2,.standards-layout h2,.about-grid h2,
+.faq-layout h2,.form-panel h2,.preview-heading h2,.faq-preview h2,
+.visit-preview h2,.feature-service h2{
+  font-size:clamp(2.25rem,4.1vw,3.35rem);
+  line-height:1.08;
+  letter-spacing:-.055em;
+}
+.history-band h2{font-size:clamp(2.2rem,3.8vw,3.15rem);line-height:1.08}
+.contact-strip h2{font-size:clamp(2.1rem,3.7vw,3rem);line-height:1.1}
+.intro-grid>div+div p,.about-grid p,.standards-layout>div:first-child>p,
+.feature-service p,.faq-layout>div:first-child>p,.contact-info h2{
+  font-size:1.05rem;line-height:1.85
+}
+.section-title>p,.standards-list p,.timeline p,.faq-item>p,
+.form-panel>p,.photo-note p,.form-disclaimer,.visit-preview>div>div:first-child>p{
+  font-size:.98rem;line-height:1.8
+}
+.service-card h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.035em}
+.service-card>p{font-size:.94rem;line-height:1.75}
+.standards-list b,.timeline h3{font-size:1.12rem;line-height:1.45}
+.faq-item>button{font-size:1.05rem;line-height:1.5}
+.nav nav>a{font-size:.9rem;font-weight:600}
+.nav-cta,.nav-mobile-cta,.button{font-size:.9rem;font-weight:800;letter-spacing:-.01em}
+.text-link{font-size:.95rem}
+.footer-grid p,.footer-grid>div>a:not(.brand),.footer-grid>div>span{font-size:.9rem;line-height:1.8}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;font-weight:600}
+.hero-proof b{font-size:.82rem}
+.hero-proof small{font-size:.78rem}
+.hero-bottom,.visual-caption,.visual-label,.visual-coordinate{font-size:.7rem}
+.service-number,.service-card-bottom span,.footer-grid h4{font-size:.72rem}
+.form-panel label{font-size:.92rem;font-weight:700}
+.form-panel input,.form-panel textarea,.form-panel select{font-size:1rem;min-height:48px}
+.form-panel textarea{min-height:120px}
+@media(max-width:760px){
+ body{font-size:16px;line-height:1.7}
+ .container{width:min(100% - 40px,620px)}
+ .hero h1,.page-hero h1{font-size:clamp(2.8rem,10.5vw,4.2rem);line-height:1.03}
+ .hero-lead{font-size:1.05rem;line-height:1.8}
+ .intro-grid h2,.section-title h2,.standards-layout h2,.about-grid h2,
+ .faq-layout h2,.form-panel h2,.preview-heading h2,.faq-preview h2,
+ .visit-preview h2,.feature-service h2{font-size:clamp(2.05rem,8vw,2.8rem)}
+ .intro-grid>div+div p,.about-grid p,.standards-layout>div:first-child>p,
+ .feature-service p,.faq-layout>div:first-child>p{font-size:1rem;line-height:1.8}
+ .section-title>p,.standards-list p,.timeline p,.faq-item>p,
+ .form-panel>p,.photo-note p,.form-disclaimer{font-size:.96rem}
+ .service-card h3{font-size:1.2rem}
+ .service-card>p{font-size:.94rem}
+ .nav nav>a{font-size:1rem}
+ .nav-cta,.nav-mobile-cta,.button{font-size:.92rem;min-height:50px}
+ .eyebrow{font-size:.7rem}
+ .hero-proof small{font-size:.8rem}
+ .footer-grid p,.footer-grid>div>a:not(.brand),.footer-grid>div>span{font-size:.92rem}
+}
