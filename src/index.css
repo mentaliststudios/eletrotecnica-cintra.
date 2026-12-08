@@ -584,3 +584,181 @@ h1,h2,h3,h4,.brand b{
  .hero-proof small{font-size:.8rem}
  .footer-grid p,.footer-grid>div>a:not(.brand),.footer-grid>div>span{font-size:.92rem}
 }
+
+
+/* CINTRA — direção de arte editorial / industrial */
+:root{
+  --yellow:#ffd000;
+  --ink:#101214;
+  --steel:#242a2f;
+  --paper:#f1f0eb;
+}
+body{font-family:'Inter',sans-serif;font-size:17px;line-height:1.78;letter-spacing:-.018em}
+h1,h2,h3,h4,.brand b,.button,.nav nav>a{
+  font-family:'Sora','Space Grotesk',sans-serif;
+}
+.hero h1,.page-hero h1{
+  font-size:clamp(3.65rem,7.2vw,6.4rem);
+  line-height:.99;
+  letter-spacing:-.078em;
+  font-weight:800;
+  max-width:850px;
+}
+.hero h1 span,.page-hero h1 span{
+  text-shadow:0 0 34px #ffc40020;
+}
+.hero-lead{font-size:clamp(1.08rem,1.5vw,1.28rem);max-width:570px;color:#c3c8cc}
+.intro-grid h2,.section-title h2,.standards-layout h2,.about-grid h2,
+.faq-layout h2,.form-panel h2,.preview-heading h2,.faq-preview h2,
+.visit-preview h2,.feature-service h2{
+  font-size:clamp(2.65rem,5vw,4.1rem);
+  line-height:1.03;
+  letter-spacing:-.075em;
+  font-weight:800;
+}
+.history-band h2,.contact-strip h2{
+  font-size:clamp(2.55rem,4.4vw,3.8rem);
+  line-height:1.04;letter-spacing:-.07em;font-weight:800
+}
+.section-title{max-width:760px;margin-bottom:58px}
+.section-title>p,.intro-grid>div+div p,.about-grid p,
+.standards-layout>div:first-child>p,.feature-service p,
+.faq-layout>div:first-child>p,.timeline p,.faq-item>p{
+  font-size:1.04rem;line-height:1.9
+}
+.eyebrow{font-size:.76rem;letter-spacing:.19em;font-weight:700}
+.button,.nav-cta,.nav-mobile-cta{font-size:.91rem;letter-spacing:.015em;min-height:54px;padding-inline:22px}
+.text-link{font-size:1rem;font-weight:800}
+.nav nav{gap:24px}
+.nav nav>a{font-size:.88rem;font-weight:650}
+.service-card{min-height:285px;padding:32px 29px 26px;position:relative;isolation:isolate;overflow:hidden}
+.service-card:before{
+ content:'';position:absolute;z-index:-1;right:-35px;bottom:-65px;width:150px;height:150px;
+ border:1px solid #c49a1630;border-radius:50%;transition:transform .5s,border-color .5s
+}
+.service-card:after{
+ content:'';position:absolute;z-index:-1;right:22px;top:0;width:1px;height:0;
+ background:var(--yellow);transition:height .4s
+}
+.service-card:hover:before{transform:scale(1.28);border-color:#c49a1680}
+.service-card:hover:after{height:44px}
+.service-card h3{font-size:1.38rem;line-height:1.25;letter-spacing:-.045em}
+.service-card>p{font-size:1rem;line-height:1.8}
+.service-symbol{width:46px;height:46px;border-color:#d2b34c70;background:#fff9}
+.service-number{font-size:.78rem;letter-spacing:.12em}
+.standards-list>div{padding:25px 18px;grid-template-columns:42px 1fr 30px}
+.standards-list b{font-size:1.18rem}
+.standards-list p{font-size:.98rem}
+.feature-service{padding:52px;position:relative;overflow:hidden;border:1px solid #ffffff12}
+.feature-service:after{
+ content:'CINTRA / 01';position:absolute;right:32px;bottom:12px;
+ color:#ffffff09;font:800 clamp(2rem,5vw,4.5rem) 'Sora',sans-serif;letter-spacing:-.08em;pointer-events:none
+}
+.feature-service h2{font-size:clamp(2.5rem,4.5vw,3.8rem)}
+.page-hero{padding:120px 0 112px;position:relative;overflow:hidden}
+.page-hero:before{
+ content:'';position:absolute;right:-110px;top:-190px;width:510px;height:510px;
+ border:1px solid #ffc40020;border-radius:50%;box-shadow:0 0 0 34px #ffc40008,0 0 0 68px #ffc40006;
+ pointer-events:none
+}
+.page-hero:after{
+ content:'ELETROTÉCNICA / MAIRIPORÃ';position:absolute;right:max(32px,calc((100vw - 1180px)/2));
+ bottom:25px;color:#ffffff24;font:10px 'DM Mono';letter-spacing:.2em
+}
+.hero{background-image:radial-gradient(ellipse at 78% 42%,#ffc40018,transparent 34%),linear-gradient(110deg,#101214 0%,#171b1f 58%,#101214 100%)}
+.hero:after{
+ content:'';position:absolute;right:-170px;top:100px;width:520px;height:520px;
+ border:1px solid #ffc40016;border-radius:50%;box-shadow:0 0 0 35px #ffc40008,0 0 0 70px #ffc40005;pointer-events:none
+}
+.hero-grid-lines{opacity:.25;background-size:58px 58px}
+.visual-glow{background:#ffc4001e;filter:blur(95px)}
+.hero-proof{padding-top:22px;border-top:1px solid #ffffff20;max-width:490px}
+.hero-bottom{font-size:.74rem;padding-block:22px}
+.intro-section,.services-section,.gallery-section,.faq-section,.contact-section{position:relative}
+.intro-section:before,.services-section:before,.gallery-section:before,.faq-section:before,.contact-section:before{
+ content:'';position:absolute;top:0;left:max(20px,calc((100vw - 1180px)/2));
+ width:72px;height:4px;background:var(--yellow)
+}
+.intro-grid{gap:115px}
+.intro-grid>div:first-child{position:relative;padding-left:28px}
+.intro-grid>div:first-child:before{content:'';position:absolute;left:0;top:5px;bottom:5px;width:3px;background:var(--yellow)}
+.section-title .eyebrow:after,.intro-grid .eyebrow:after{
+ content:' ';display:inline-block;width:42px;height:1px;background:#c49a16;margin-left:8px;vertical-align:middle
+}
+.history-band{background-image:linear-gradient(90deg,#ffffff08 1px,transparent 1px),linear-gradient(#ffffff08 1px,transparent 1px);background-size:54px 54px;background-position:center}
+.history-band-inner{position:relative}
+.history-year{font-size:clamp(5rem,9vw,8.5rem);text-shadow:0 12px 35px #0005}
+.history-year span{font-size:.65em}
+.contact-strip{position:relative;overflow:hidden}
+.contact-strip:after{
+ content:'⚡';position:absolute;right:8%;top:-75px;font-size:clamp(12rem,24vw,23rem);
+ color:#17191b0c;line-height:1;pointer-events:none;transform:rotate(-12deg)
+}
+.contact-strip-inner{position:relative;z-index:1}
+.gallery-preview,.faq-preview,.visit-preview{position:relative}
+.preview-empty,.gallery-notice,.hours-card,.form-panel,.visit-hours{
+ border:1px solid #ffffff1c
+}
+.preview-empty{padding:30px;position:relative}
+.preview-empty:before{content:'REGISTRO / CINTRA';position:absolute;right:20px;top:18px;font:9px 'DM Mono';letter-spacing:.16em;color:#899198}
+.faq-preview-list>div{padding:25px 26px;border-left:2px solid #ffc400;background:#ffffff08;margin-bottom:12px}
+.faq-preview-list b{font:700 1.12rem 'Sora',sans-serif}
+.faq-preview-list p{font-size:1rem;line-height:1.8;color:#adb5bb}
+.visit-hours{padding:30px;background:#1e2327}
+.visit-hours>div{margin-bottom:22px}
+.visit-hours>div b{font:700 .78rem 'DM Mono';letter-spacing:.14em}
+.visit-hours p{font-size:1rem;padding:14px 0}
+.visit-hours strong{font-family:'Sora',sans-serif}
+.about-big-number{font-size:clamp(8rem,17vw,12rem);text-shadow:0 15px 45px #0001}
+.timeline>div{min-height:155px}
+.timeline>div>b{font-size:.9rem;letter-spacing:.04em}
+.timeline h3{font-size:1.35rem}
+.faq-item>button{padding:26px 0}
+.faq-item>button b{font:650 1.08rem 'Sora',sans-serif}
+.faq-item>p{font-size:1rem}
+.form-panel{padding:44px}
+.form-panel h2{font-size:clamp(2.5rem,4vw,3.5rem)}
+.form-panel label{font-size:.96rem}
+.form-panel input,.form-panel textarea,.form-panel select{font-size:1rem;min-height:54px;padding:14px 16px}
+.form-panel textarea{min-height:130px}
+.contact-info h2{font-size:clamp(2.6rem,4vw,3.6rem);line-height:1.04;letter-spacing:-.07em}
+.contact-method{padding:23px 0}
+.contact-method b{font-size:1.08rem}
+.footer{position:relative;overflow:hidden}
+.footer:before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--yellow),#ffc40000 70%)}
+.footer-grid{padding-top:12px}
+.whatsapp-float{font-size:.9rem;padding:15px 20px;letter-spacing:.01em}
+@media(max-width:760px){
+ body{font-size:16px}
+ .hero h1,.page-hero h1{font-size:clamp(3.15rem,12.4vw,4.45rem);line-height:1.01}
+ .hero-lead{font-size:1.05rem}
+ .page-hero{padding:88px 0 92px}
+ .page-hero:before{width:300px;height:300px;right:-160px;top:-95px}
+ .page-hero:after{font-size:8px;right:20px;bottom:16px}
+ .intro-grid h2,.section-title h2,.standards-layout h2,.about-grid h2,.faq-layout h2,
+ .form-panel h2,.preview-heading h2,.faq-preview h2,.visit-preview h2,.feature-service h2{
+  font-size:clamp(2.35rem,9.3vw,3.15rem)
+ }
+ .history-band h2,.contact-strip h2{font-size:clamp(2.25rem,8.5vw,3rem)}
+ .service-card{min-height:260px;padding:26px 23px}
+ .service-card h3{font-size:1.25rem}
+ .service-card>p{font-size:.96rem}
+ .feature-service{padding:28px 23px;grid-template-columns:48px 1fr;gap:16px}
+ .feature-service .feature-icon{width:46px;height:46px}
+ .feature-service .feature-index{grid-column:2;font-size:1.5rem}
+ .form-panel{padding:28px 22px}
+ .intro-grid{gap:38px}
+ .intro-grid>div:first-child{padding-left:18px}
+ .standards-list>div{padding:20px 8px;gap:12px}
+ .history-year{font-size:5rem}
+ .contact-strip:after{right:-25px;top:auto;bottom:-65px;font-size:10rem}
+ .whatsapp-float{right:14px;bottom:14px;padding:13px 16px}
+ .preview-empty{padding:24px}
+}
+@media(max-width:420px){
+ .hero h1,.page-hero h1{font-size:3rem}
+ .hero-actions .button{width:100%}
+ .form-row{grid-template-columns:1fr}
+ .feature-service{grid-template-columns:1fr}
+ .feature-service .feature-index{grid-column:1}
+}
