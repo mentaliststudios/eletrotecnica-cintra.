@@ -874,3 +874,18 @@ h1,h2,h3,h4,.brand b,.button,.nav nav>a{
  .hero-map-card{grid-template-columns:.8fr 1.2fr}
  .hero-map-info b{font-size:.82rem}
 }
+
+
+/* CINTRA — transições de rota e microinterações de clique */
+.route-transition{min-height:55vh;transform-origin:50% 0;will-change:opacity,transform,filter}
+a,button,[role="button"],input,select,textarea{-webkit-tap-highlight-color:transparent}
+a,button{touch-action:manipulation}
+a:active,button:active,[role="button"]:active{transform:scale(.975)}
+.button:active,.nav-cta:active,.nav-mobile-cta:active,.whatsapp-float:active{transform:scale(.965)}
+.service-card:active,.faq-item>button:active,.contact-method:active{transform:scale(.99)}
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--yellow);outline-offset:4px}
+.nav nav>a,.service-card-bottom a,.gallery-filters button,.menu-toggle,.faq-item>button{transition:color .25s,background .25s,border-color .25s,transform .2s,box-shadow .25s}
+@media(prefers-reduced-motion:reduce){
+ .route-transition{will-change:auto}
+ a:active,button:active,[role="button"]:active,.service-card:active,.faq-item>button:active,.contact-method:active{transform:none}
+}
