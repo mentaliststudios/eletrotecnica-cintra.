@@ -956,3 +956,35 @@ a:active,button:active,[role="button"]:active{transform:scale(.975)}
  .route-transition{will-change:auto}
  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+
+/* CINTRA — botão hambúrguer com transformação contínua das três linhas */
+.menu-toggle{
+ position:relative;overflow:hidden;isolation:isolate;
+ transition:background .28s var(--motion-ease),border-color .28s var(--motion-ease),box-shadow .28s var(--motion-ease),transform .22s var(--motion-ease);
+}
+.menu-toggle:before{
+ content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,#ffc40022,transparent 68%);
+ opacity:0;transition:opacity .3s ease;z-index:-1;
+}
+.menu-toggle:hover:before,.menu-toggle.is-open:before{opacity:1}
+.menu-toggle:hover,.menu-toggle.is-open{border-color:#ffc40088;box-shadow:0 0 0 4px #ffc40010}
+.menu-lines{width:19px;height:16px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;position:relative}
+.menu-lines i{display:block;width:19px;height:2px;border-radius:10px;background:currentColor;transform-origin:center;transition:transform .42s cubic-bezier(.65,0,.25,1),width .32s cubic-bezier(.22,.61,.36,1),opacity .22s ease,background .25s ease}
+.menu-lines i:nth-child(2){width:13px}
+.menu-toggle:hover .menu-lines i:nth-child(2){width:19px}
+.menu-toggle.is-open .menu-lines i{background:var(--yellow)}
+.menu-toggle.is-open .menu-lines i:first-child{transform:translateY(7px) rotate(45deg)}
+.menu-toggle.is-open .menu-lines i:nth-child(2){width:19px;opacity:0;transform:scaleX(.25)}
+.menu-toggle.is-open .menu-lines i:last-child{transform:translateY(-7px) rotate(-45deg)}
+/* Detalhes gráficos discretos para dar mais acabamento sem pesar a composição */
+.service-card{position:relative;isolation:isolate;overflow:hidden}
+.service-card:before{content:'';position:absolute;top:0;left:25px;right:25px;height:2px;background:linear-gradient(90deg,transparent,var(--yellow),transparent);opacity:.0;transform:scaleX(.45);transform-origin:center;transition:opacity .35s ease,transform .45s cubic-bezier(.22,.61,.36,1)}
+.service-card:hover:before{opacity:.9;transform:scaleX(1)}
+.service-number{letter-spacing:.14em}
+.service-symbol{transition:transform .38s cubic-bezier(.22,.61,.36,1),border-color .3s ease,color .3s ease,background .3s ease}
+.service-card:hover .service-symbol{transform:translateY(-3px) rotate(-5deg);border-color:#ffc40066;background:#ffc40012;color:#9a7400}
+.section-title{position:relative}
+.section-title:after{content:'';display:block;width:54px;height:2px;margin-top:25px;background:linear-gradient(90deg,var(--yellow),transparent);transform-origin:left;opacity:.8}
+.hero-map-card:after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff08}
+@media(prefers-reduced-motion:reduce){.menu-toggle,.menu-lines i,.service-card:before,.service-symbol{transition:none!important}}
